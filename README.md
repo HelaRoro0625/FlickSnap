@@ -25,8 +25,3 @@
 ## 关于
 
 由 **HelaRoro** 开发，使用 DeepSeek Flash 系列模型，配合 DeepSeek Harness 进行代码生成。
-
-## 许可证
-
-[MIT](LICENSE)
-
