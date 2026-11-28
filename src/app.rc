@@ -1,0 +1,49 @@
+#pragma code_page(65001)
+
+#include <windows.h>
+#include "resource.h"
+
+1 24 "app.manifest"
+
+// 程序图标（app.ico 内含 16/32/48/64/128/192/256 多种尺寸）
+IDI_APP ICON "app.ico"
+
+// 设置窗口：控件全部在运行时创建，模板只保留尺寸与字体。
+// 宽度在 WM_INITDIALOG 里按逻辑像素改成与 SingleStart 设置窗口一致，高度沿用这里的 266。
+IDD_SETTINGS DIALOGEX 0, 0, 200, 266
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "设置"
+FONT 9, "Microsoft YaHei", 400, 0, 1
+BEGIN
+END
+
+// 关于窗口底部的 "Vetted AI Use" 标识（PNG 原样嵌入，运行时用 GDI+ 解码）
+IDR_AI_BADGE RCDATA "AI_Used.png"
+
+1 VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "HelaRoro"
+            VALUE "FileDescription", "FlickSnap"
+            VALUE "FileVersion", "0.1"
+            VALUE "InternalName", "FlickSnap"
+            VALUE "OriginalFilename", "FlickSnap.exe"
+            VALUE "ProductName", "FlickSnap"
+            VALUE "ProductVersion", "0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END

@@ -1,0 +1,7 @@
+﻿build/*.o
+build/*.exe
+build/*.zip
+build/*.res
+artifacts/
+*.log
+src/icon.zip
